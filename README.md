@@ -1,2 +1,2 @@
-# learn-and-grow-
+# learn-and-grow
 LEARN &amp; GROW — Educational Learning Platform
